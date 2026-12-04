@@ -1,0 +1,4 @@
+build/
+demo.wav
+.DS_Store
+examples/daisy/libDaisy/
